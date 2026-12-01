@@ -1,0 +1,9 @@
+# Copy to terraform.tfvars (git-ignored) and adjust. Supply the DB password through the
+# environment instead of this file:  export TF_VAR_db_password="$(openssl rand -base64 32)"
+region                = "eu-central-1"
+environment           = "prod"
+api_image             = "ghcr.io/switamariusz-engineerandairesearch/compliance-center-api:v0.1.0"
+web_image             = "ghcr.io/switamariusz-engineerandairesearch/compliance-center-web:v0.1.0"
+certificate_arn       = "arn:aws:acm:eu-central-1:123456789012:certificate/00000000-0000-0000-0000-000000000000"
+allowed_ingress_cidrs = ["0.0.0.0/0"]
+cors_origins          = []

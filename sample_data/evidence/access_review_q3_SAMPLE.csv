@@ -1,0 +1,10 @@
+# SAMPLE EVIDENCE - fictional data for Brightpath Cloud (sample)
+system,account,role,reviewer,decision,ticket
+Production AWS (sample),eng-user-01,ReadOnly,priya.natarajan,keep,ACR-1042
+Production AWS (sample),eng-user-02,PowerUser,priya.natarajan,downgrade to ReadOnly,ACR-1043
+Production AWS (sample),contractor-07,ReadOnly,priya.natarajan,revoke (contract ended),ACR-1044
+Database (sample),svc-reporting,ReadReplica,diego.alvarez,keep,ACR-1045
+Support desk (sample),agent-12,Agent,marcus.chen,keep,ACR-1046
+Support desk (sample),agent-19,Admin,marcus.chen,downgrade to Agent,ACR-1047
+Source control (sample),eng-user-05,Maintainer,diego.alvarez,keep,ACR-1048
+Source control (sample),former-eng-03,Developer,diego.alvarez,revoke (terminated),ACR-1049

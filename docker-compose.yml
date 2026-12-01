@@ -1,0 +1,65 @@
+# Local stack: PostgreSQL + API + web console.
+#   cp .env.example .env && docker compose up --build
+#   docker compose run --rm api compliance-center load-sample      # optional fictional demo tenant
+name: compliance-center
+
+x-api-env: &api-env
+  CC_ENVIRONMENT: ${CC_ENVIRONMENT:-development}
+  CC_DATABASE_URL: postgresql+psycopg://${POSTGRES_USER:-compliance}:${POSTGRES_PASSWORD:?set POSTGRES_PASSWORD in .env}@db:5432/${POSTGRES_DB:-compliance_center}
+  CC_CORS_ORIGINS: '["http://localhost:8080","http://localhost:5173"]'
+  CC_SAMPLE_DIR: /sample_data
+  CC_LOG_LEVEL: ${CC_LOG_LEVEL:-INFO}
+
+services:
+  db:
+    image: postgres:16-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-compliance}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?set POSTGRES_PASSWORD in .env}
+      POSTGRES_DB: ${POSTGRES_DB:-compliance_center}
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+
+  migrate:
+    build: ./api
+    image: compliance-center-api:local
+    command: ["compliance-center", "migrate"]
+    environment: *api-env
+    depends_on:
+      db:
+        condition: service_healthy
+
+  api:
+    build: ./api
+    image: compliance-center-api:local
+    restart: unless-stopped
+    environment: *api-env
+    volumes:
+      - evidence:/var/lib/compliance-center/evidence
+      - ./sample_data:/sample_data:ro
+    ports:
+      - "127.0.0.1:8000:8000"
+    depends_on:
+      migrate:
+        condition: service_completed_successfully
+
+  web:
+    build: ./web
+    restart: unless-stopped
+    environment:
+      API_UPSTREAM: http://api:8000
+      NGINX_RESOLVER: 127.0.0.11
+    ports:
+      - "127.0.0.1:8080:8080"
+    depends_on:
+      - api
+
+volumes:
+  pgdata:
+  evidence:

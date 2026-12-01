@@ -1,0 +1,907 @@
+{
+ "note": "Requirement titles are short paraphrases for cross-referencing. Consult the official framework publications for authoritative text.",
+ "frameworks": [
+  {
+   "code": "SOC2",
+   "name": "SOC 2 Trust Services Criteria",
+   "version": "2017, revised points of focus 2022",
+   "scope": "Security (Common Criteria), Availability, Confidentiality",
+   "requirements": [
+    {
+     "ref": "CC1.1",
+     "category": "Control Environment",
+     "title": "Demonstrates commitment to integrity and ethical values"
+    },
+    {
+     "ref": "CC1.2",
+     "category": "Control Environment",
+     "title": "Board of directors demonstrates independence and exercises oversight"
+    },
+    {
+     "ref": "CC1.3",
+     "category": "Control Environment",
+     "title": "Management establishes structures, reporting lines, authorities and responsibilities"
+    },
+    {
+     "ref": "CC1.4",
+     "category": "Control Environment",
+     "title": "Demonstrates commitment to attract, develop and retain competent individuals"
+    },
+    {
+     "ref": "CC1.5",
+     "category": "Control Environment",
+     "title": "Holds individuals accountable for internal control responsibilities"
+    },
+    {
+     "ref": "CC2.1",
+     "category": "Communication and Information",
+     "title": "Obtains or generates and uses relevant, quality information"
+    },
+    {
+     "ref": "CC2.2",
+     "category": "Communication and Information",
+     "title": "Internally communicates information, including objectives and responsibilities"
+    },
+    {
+     "ref": "CC2.3",
+     "category": "Communication and Information",
+     "title": "Communicates with external parties regarding matters affecting internal control"
+    },
+    {
+     "ref": "CC3.1",
+     "category": "Risk Assessment",
+     "title": "Specifies objectives with sufficient clarity to identify and assess risks"
+    },
+    {
+     "ref": "CC3.2",
+     "category": "Risk Assessment",
+     "title": "Identifies risks to the achievement of objectives and analyzes them"
+    },
+    {
+     "ref": "CC3.3",
+     "category": "Risk Assessment",
+     "title": "Considers the potential for fraud in assessing risks"
+    },
+    {
+     "ref": "CC3.4",
+     "category": "Risk Assessment",
+     "title": "Identifies and assesses changes that could significantly impact internal control"
+    },
+    {
+     "ref": "CC4.1",
+     "category": "Monitoring Activities",
+     "title": "Selects, develops and performs ongoing and/or separate evaluations"
+    },
+    {
+     "ref": "CC4.2",
+     "category": "Monitoring Activities",
+     "title": "Evaluates and communicates internal control deficiencies in a timely manner"
+    },
+    {
+     "ref": "CC5.1",
+     "category": "Control Activities",
+     "title": "Selects and develops control activities that mitigate risks"
+    },
+    {
+     "ref": "CC5.2",
+     "category": "Control Activities",
+     "title": "Selects and develops general control activities over technology"
+    },
+    {
+     "ref": "CC5.3",
+     "category": "Control Activities",
+     "title": "Deploys control activities through policies and procedures"
+    },
+    {
+     "ref": "CC6.1",
+     "category": "Logical and Physical Access",
+     "title": "Implements logical access security software, infrastructure and architectures"
+    },
+    {
+     "ref": "CC6.2",
+     "category": "Logical and Physical Access",
+     "title": "Registers and authorizes new users prior to issuing credentials"
+    },
+    {
+     "ref": "CC6.3",
+     "category": "Logical and Physical Access",
+     "title": "Authorizes, modifies or removes access based on roles and least privilege"
+    },
+    {
+     "ref": "CC6.4",
+     "category": "Logical and Physical Access",
+     "title": "Restricts physical access to facilities and protected information assets"
+    },
+    {
+     "ref": "CC6.5",
+     "category": "Logical and Physical Access",
+     "title": "Discontinues logical and physical protections over assets only after data is removed"
+    },
+    {
+     "ref": "CC6.6",
+     "category": "Logical and Physical Access",
+     "title": "Implements logical access security measures against threats from outside system boundaries"
+    },
+    {
+     "ref": "CC6.7",
+     "category": "Logical and Physical Access",
+     "title": "Restricts the transmission, movement and removal of information"
+    },
+    {
+     "ref": "CC6.8",
+     "category": "Logical and Physical Access",
+     "title": "Prevents or detects and acts upon unauthorized or malicious software"
+    },
+    {
+     "ref": "CC7.1",
+     "category": "System Operations",
+     "title": "Uses detection and monitoring procedures to identify configuration changes and vulnerabilities"
+    },
+    {
+     "ref": "CC7.2",
+     "category": "System Operations",
+     "title": "Monitors system components for anomalies indicative of malicious acts or errors"
+    },
+    {
+     "ref": "CC7.3",
+     "category": "System Operations",
+     "title": "Evaluates security events to determine whether they are incidents"
+    },
+    {
+     "ref": "CC7.4",
+     "category": "System Operations",
+     "title": "Responds to identified security incidents with a defined response program"
+    },
+    {
+     "ref": "CC7.5",
+     "category": "System Operations",
+     "title": "Identifies, develops and implements activities to recover from security incidents"
+    },
+    {
+     "ref": "CC8.1",
+     "category": "Change Management",
+     "title": "Authorizes, designs, develops, tests, approves and implements changes"
+    },
+    {
+     "ref": "CC9.1",
+     "category": "Risk Mitigation",
+     "title": "Identifies, selects and develops risk mitigation activities for business disruptions"
+    },
+    {
+     "ref": "CC9.2",
+     "category": "Risk Mitigation",
+     "title": "Assesses and manages risks associated with vendors and business partners"
+    },
+    {
+     "ref": "A1.1",
+     "category": "Availability",
+     "title": "Maintains, monitors and evaluates current processing capacity"
+    },
+    {
+     "ref": "A1.2",
+     "category": "Availability",
+     "title": "Authorizes, designs and maintains environmental protections, backup and recovery infrastructure"
+    },
+    {
+     "ref": "A1.3",
+     "category": "Availability",
+     "title": "Tests recovery plan procedures supporting system recovery"
+    },
+    {
+     "ref": "C1.1",
+     "category": "Confidentiality",
+     "title": "Identifies and maintains confidential information"
+    },
+    {
+     "ref": "C1.2",
+     "category": "Confidentiality",
+     "title": "Disposes of confidential information"
+    }
+   ]
+  },
+  {
+   "code": "ISO27001",
+   "name": "ISO/IEC 27001 Annex A",
+   "version": "2022",
+   "scope": "All 93 Annex A controls",
+   "requirements": [
+    {
+     "ref": "A.5.1",
+     "category": "Organizational controls",
+     "title": "Policies for information security"
+    },
+    {
+     "ref": "A.5.2",
+     "category": "Organizational controls",
+     "title": "Information security roles and responsibilities"
+    },
+    {
+     "ref": "A.5.3",
+     "category": "Organizational controls",
+     "title": "Segregation of duties"
+    },
+    {
+     "ref": "A.5.4",
+     "category": "Organizational controls",
+     "title": "Management responsibilities"
+    },
+    {
+     "ref": "A.5.5",
+     "category": "Organizational controls",
+     "title": "Contact with authorities"
+    },
+    {
+     "ref": "A.5.6",
+     "category": "Organizational controls",
+     "title": "Contact with special interest groups"
+    },
+    {
+     "ref": "A.5.7",
+     "category": "Organizational controls",
+     "title": "Threat intelligence"
+    },
+    {
+     "ref": "A.5.8",
+     "category": "Organizational controls",
+     "title": "Information security in project management"
+    },
+    {
+     "ref": "A.5.9",
+     "category": "Organizational controls",
+     "title": "Inventory of information and other associated assets"
+    },
+    {
+     "ref": "A.5.10",
+     "category": "Organizational controls",
+     "title": "Acceptable use of information and other associated assets"
+    },
+    {
+     "ref": "A.5.11",
+     "category": "Organizational controls",
+     "title": "Return of assets"
+    },
+    {
+     "ref": "A.5.12",
+     "category": "Organizational controls",
+     "title": "Classification of information"
+    },
+    {
+     "ref": "A.5.13",
+     "category": "Organizational controls",
+     "title": "Labelling of information"
+    },
+    {
+     "ref": "A.5.14",
+     "category": "Organizational controls",
+     "title": "Information transfer"
+    },
+    {
+     "ref": "A.5.15",
+     "category": "Organizational controls",
+     "title": "Access control"
+    },
+    {
+     "ref": "A.5.16",
+     "category": "Organizational controls",
+     "title": "Identity management"
+    },
+    {
+     "ref": "A.5.17",
+     "category": "Organizational controls",
+     "title": "Authentication information"
+    },
+    {
+     "ref": "A.5.18",
+     "category": "Organizational controls",
+     "title": "Access rights"
+    },
+    {
+     "ref": "A.5.19",
+     "category": "Organizational controls",
+     "title": "Information security in supplier relationships"
+    },
+    {
+     "ref": "A.5.20",
+     "category": "Organizational controls",
+     "title": "Addressing information security within supplier agreements"
+    },
+    {
+     "ref": "A.5.21",
+     "category": "Organizational controls",
+     "title": "Managing information security in the ICT supply chain"
+    },
+    {
+     "ref": "A.5.22",
+     "category": "Organizational controls",
+     "title": "Monitoring, review and change management of supplier services"
+    },
+    {
+     "ref": "A.5.23",
+     "category": "Organizational controls",
+     "title": "Information security for use of cloud services"
+    },
+    {
+     "ref": "A.5.24",
+     "category": "Organizational controls",
+     "title": "Information security incident management planning and preparation"
+    },
+    {
+     "ref": "A.5.25",
+     "category": "Organizational controls",
+     "title": "Assessment and decision on information security events"
+    },
+    {
+     "ref": "A.5.26",
+     "category": "Organizational controls",
+     "title": "Response to information security incidents"
+    },
+    {
+     "ref": "A.5.27",
+     "category": "Organizational controls",
+     "title": "Learning from information security incidents"
+    },
+    {
+     "ref": "A.5.28",
+     "category": "Organizational controls",
+     "title": "Collection of evidence"
+    },
+    {
+     "ref": "A.5.29",
+     "category": "Organizational controls",
+     "title": "Information security during disruption"
+    },
+    {
+     "ref": "A.5.30",
+     "category": "Organizational controls",
+     "title": "ICT readiness for business continuity"
+    },
+    {
+     "ref": "A.5.31",
+     "category": "Organizational controls",
+     "title": "Legal, statutory, regulatory and contractual requirements"
+    },
+    {
+     "ref": "A.5.32",
+     "category": "Organizational controls",
+     "title": "Intellectual property rights"
+    },
+    {
+     "ref": "A.5.33",
+     "category": "Organizational controls",
+     "title": "Protection of records"
+    },
+    {
+     "ref": "A.5.34",
+     "category": "Organizational controls",
+     "title": "Privacy and protection of PII"
+    },
+    {
+     "ref": "A.5.35",
+     "category": "Organizational controls",
+     "title": "Independent review of information security"
+    },
+    {
+     "ref": "A.5.36",
+     "category": "Organizational controls",
+     "title": "Compliance with policies, rules and standards for information security"
+    },
+    {
+     "ref": "A.5.37",
+     "category": "Organizational controls",
+     "title": "Documented operating procedures"
+    },
+    {
+     "ref": "A.6.1",
+     "category": "People controls",
+     "title": "Screening"
+    },
+    {
+     "ref": "A.6.2",
+     "category": "People controls",
+     "title": "Terms and conditions of employment"
+    },
+    {
+     "ref": "A.6.3",
+     "category": "People controls",
+     "title": "Information security awareness, education and training"
+    },
+    {
+     "ref": "A.6.4",
+     "category": "People controls",
+     "title": "Disciplinary process"
+    },
+    {
+     "ref": "A.6.5",
+     "category": "People controls",
+     "title": "Responsibilities after termination or change of employment"
+    },
+    {
+     "ref": "A.6.6",
+     "category": "People controls",
+     "title": "Confidentiality or non-disclosure agreements"
+    },
+    {
+     "ref": "A.6.7",
+     "category": "People controls",
+     "title": "Remote working"
+    },
+    {
+     "ref": "A.6.8",
+     "category": "People controls",
+     "title": "Information security event reporting"
+    },
+    {
+     "ref": "A.7.1",
+     "category": "Physical controls",
+     "title": "Physical security perimeters"
+    },
+    {
+     "ref": "A.7.2",
+     "category": "Physical controls",
+     "title": "Physical entry"
+    },
+    {
+     "ref": "A.7.3",
+     "category": "Physical controls",
+     "title": "Securing offices, rooms and facilities"
+    },
+    {
+     "ref": "A.7.4",
+     "category": "Physical controls",
+     "title": "Physical security monitoring"
+    },
+    {
+     "ref": "A.7.5",
+     "category": "Physical controls",
+     "title": "Protecting against physical and environmental threats"
+    },
+    {
+     "ref": "A.7.6",
+     "category": "Physical controls",
+     "title": "Working in secure areas"
+    },
+    {
+     "ref": "A.7.7",
+     "category": "Physical controls",
+     "title": "Clear desk and clear screen"
+    },
+    {
+     "ref": "A.7.8",
+     "category": "Physical controls",
+     "title": "Equipment siting and protection"
+    },
+    {
+     "ref": "A.7.9",
+     "category": "Physical controls",
+     "title": "Security of assets off-premises"
+    },
+    {
+     "ref": "A.7.10",
+     "category": "Physical controls",
+     "title": "Storage media"
+    },
+    {
+     "ref": "A.7.11",
+     "category": "Physical controls",
+     "title": "Supporting utilities"
+    },
+    {
+     "ref": "A.7.12",
+     "category": "Physical controls",
+     "title": "Cabling security"
+    },
+    {
+     "ref": "A.7.13",
+     "category": "Physical controls",
+     "title": "Equipment maintenance"
+    },
+    {
+     "ref": "A.7.14",
+     "category": "Physical controls",
+     "title": "Secure disposal or re-use of equipment"
+    },
+    {
+     "ref": "A.8.1",
+     "category": "Technological controls",
+     "title": "User endpoint devices"
+    },
+    {
+     "ref": "A.8.2",
+     "category": "Technological controls",
+     "title": "Privileged access rights"
+    },
+    {
+     "ref": "A.8.3",
+     "category": "Technological controls",
+     "title": "Information access restriction"
+    },
+    {
+     "ref": "A.8.4",
+     "category": "Technological controls",
+     "title": "Access to source code"
+    },
+    {
+     "ref": "A.8.5",
+     "category": "Technological controls",
+     "title": "Secure authentication"
+    },
+    {
+     "ref": "A.8.6",
+     "category": "Technological controls",
+     "title": "Capacity management"
+    },
+    {
+     "ref": "A.8.7",
+     "category": "Technological controls",
+     "title": "Protection against malware"
+    },
+    {
+     "ref": "A.8.8",
+     "category": "Technological controls",
+     "title": "Management of technical vulnerabilities"
+    },
+    {
+     "ref": "A.8.9",
+     "category": "Technological controls",
+     "title": "Configuration management"
+    },
+    {
+     "ref": "A.8.10",
+     "category": "Technological controls",
+     "title": "Information deletion"
+    },
+    {
+     "ref": "A.8.11",
+     "category": "Technological controls",
+     "title": "Data masking"
+    },
+    {
+     "ref": "A.8.12",
+     "category": "Technological controls",
+     "title": "Data leakage prevention"
+    },
+    {
+     "ref": "A.8.13",
+     "category": "Technological controls",
+     "title": "Information backup"
+    },
+    {
+     "ref": "A.8.14",
+     "category": "Technological controls",
+     "title": "Redundancy of information processing facilities"
+    },
+    {
+     "ref": "A.8.15",
+     "category": "Technological controls",
+     "title": "Logging"
+    },
+    {
+     "ref": "A.8.16",
+     "category": "Technological controls",
+     "title": "Monitoring activities"
+    },
+    {
+     "ref": "A.8.17",
+     "category": "Technological controls",
+     "title": "Clock synchronization"
+    },
+    {
+     "ref": "A.8.18",
+     "category": "Technological controls",
+     "title": "Use of privileged utility programs"
+    },
+    {
+     "ref": "A.8.19",
+     "category": "Technological controls",
+     "title": "Installation of software on operational systems"
+    },
+    {
+     "ref": "A.8.20",
+     "category": "Technological controls",
+     "title": "Networks security"
+    },
+    {
+     "ref": "A.8.21",
+     "category": "Technological controls",
+     "title": "Security of network services"
+    },
+    {
+     "ref": "A.8.22",
+     "category": "Technological controls",
+     "title": "Segregation of networks"
+    },
+    {
+     "ref": "A.8.23",
+     "category": "Technological controls",
+     "title": "Web filtering"
+    },
+    {
+     "ref": "A.8.24",
+     "category": "Technological controls",
+     "title": "Use of cryptography"
+    },
+    {
+     "ref": "A.8.25",
+     "category": "Technological controls",
+     "title": "Secure development life cycle"
+    },
+    {
+     "ref": "A.8.26",
+     "category": "Technological controls",
+     "title": "Application security requirements"
+    },
+    {
+     "ref": "A.8.27",
+     "category": "Technological controls",
+     "title": "Secure system architecture and engineering principles"
+    },
+    {
+     "ref": "A.8.28",
+     "category": "Technological controls",
+     "title": "Secure coding"
+    },
+    {
+     "ref": "A.8.29",
+     "category": "Technological controls",
+     "title": "Security testing in development and acceptance"
+    },
+    {
+     "ref": "A.8.30",
+     "category": "Technological controls",
+     "title": "Outsourced development"
+    },
+    {
+     "ref": "A.8.31",
+     "category": "Technological controls",
+     "title": "Separation of development, test and production environments"
+    },
+    {
+     "ref": "A.8.32",
+     "category": "Technological controls",
+     "title": "Change management"
+    },
+    {
+     "ref": "A.8.33",
+     "category": "Technological controls",
+     "title": "Test information"
+    },
+    {
+     "ref": "A.8.34",
+     "category": "Technological controls",
+     "title": "Protection of information systems during audit testing"
+    }
+   ]
+  },
+  {
+   "code": "NIST_CSF",
+   "name": "NIST Cybersecurity Framework",
+   "version": "2.0",
+   "scope": "Functions and categories",
+   "requirements": [
+    {
+     "ref": "GV.OC",
+     "category": "Govern",
+     "title": "Organizational Context"
+    },
+    {
+     "ref": "GV.RM",
+     "category": "Govern",
+     "title": "Risk Management Strategy"
+    },
+    {
+     "ref": "GV.RR",
+     "category": "Govern",
+     "title": "Roles, Responsibilities, and Authorities"
+    },
+    {
+     "ref": "GV.PO",
+     "category": "Govern",
+     "title": "Policy"
+    },
+    {
+     "ref": "GV.OV",
+     "category": "Govern",
+     "title": "Oversight"
+    },
+    {
+     "ref": "GV.SC",
+     "category": "Govern",
+     "title": "Cybersecurity Supply Chain Risk Management"
+    },
+    {
+     "ref": "ID.AM",
+     "category": "Identify",
+     "title": "Asset Management"
+    },
+    {
+     "ref": "ID.RA",
+     "category": "Identify",
+     "title": "Risk Assessment"
+    },
+    {
+     "ref": "ID.IM",
+     "category": "Identify",
+     "title": "Improvement"
+    },
+    {
+     "ref": "PR.AA",
+     "category": "Protect",
+     "title": "Identity Management, Authentication, and Access Control"
+    },
+    {
+     "ref": "PR.AT",
+     "category": "Protect",
+     "title": "Awareness and Training"
+    },
+    {
+     "ref": "PR.DS",
+     "category": "Protect",
+     "title": "Data Security"
+    },
+    {
+     "ref": "PR.PS",
+     "category": "Protect",
+     "title": "Platform Security"
+    },
+    {
+     "ref": "PR.IR",
+     "category": "Protect",
+     "title": "Technology Infrastructure Resilience"
+    },
+    {
+     "ref": "DE.CM",
+     "category": "Detect",
+     "title": "Continuous Monitoring"
+    },
+    {
+     "ref": "DE.AE",
+     "category": "Detect",
+     "title": "Adverse Event Analysis"
+    },
+    {
+     "ref": "RS.MA",
+     "category": "Respond",
+     "title": "Incident Management"
+    },
+    {
+     "ref": "RS.AN",
+     "category": "Respond",
+     "title": "Incident Analysis"
+    },
+    {
+     "ref": "RS.CO",
+     "category": "Respond",
+     "title": "Incident Response Reporting and Communication"
+    },
+    {
+     "ref": "RS.MI",
+     "category": "Respond",
+     "title": "Incident Mitigation"
+    },
+    {
+     "ref": "RC.RP",
+     "category": "Recover",
+     "title": "Incident Recovery Plan Execution"
+    },
+    {
+     "ref": "RC.CO",
+     "category": "Recover",
+     "title": "Incident Recovery Communication"
+    }
+   ]
+  },
+  {
+   "code": "GDPR",
+   "name": "EU General Data Protection Regulation",
+   "version": "2016/679",
+   "scope": "Articles most relevant to a B2B SaaS controller/processor",
+   "requirements": [
+    {
+     "ref": "Art. 5",
+     "category": "Principles",
+     "title": "Principles relating to processing of personal data"
+    },
+    {
+     "ref": "Art. 6",
+     "category": "Principles",
+     "title": "Lawfulness of processing"
+    },
+    {
+     "ref": "Art. 7",
+     "category": "Principles",
+     "title": "Conditions for consent"
+    },
+    {
+     "ref": "Art. 12",
+     "category": "Data subject rights",
+     "title": "Transparent information, communication and modalities"
+    },
+    {
+     "ref": "Art. 13",
+     "category": "Data subject rights",
+     "title": "Information to be provided where personal data are collected from the data subject"
+    },
+    {
+     "ref": "Art. 15",
+     "category": "Data subject rights",
+     "title": "Right of access by the data subject"
+    },
+    {
+     "ref": "Art. 16",
+     "category": "Data subject rights",
+     "title": "Right to rectification"
+    },
+    {
+     "ref": "Art. 17",
+     "category": "Data subject rights",
+     "title": "Right to erasure"
+    },
+    {
+     "ref": "Art. 20",
+     "category": "Data subject rights",
+     "title": "Right to data portability"
+    },
+    {
+     "ref": "Art. 21",
+     "category": "Data subject rights",
+     "title": "Right to object"
+    },
+    {
+     "ref": "Art. 24",
+     "category": "Controller and processor",
+     "title": "Responsibility of the controller"
+    },
+    {
+     "ref": "Art. 25",
+     "category": "Controller and processor",
+     "title": "Data protection by design and by default"
+    },
+    {
+     "ref": "Art. 28",
+     "category": "Controller and processor",
+     "title": "Processor"
+    },
+    {
+     "ref": "Art. 30",
+     "category": "Controller and processor",
+     "title": "Records of processing activities"
+    },
+    {
+     "ref": "Art. 32",
+     "category": "Security of personal data",
+     "title": "Security of processing"
+    },
+    {
+     "ref": "Art. 33",
+     "category": "Security of personal data",
+     "title": "Notification of a personal data breach to the supervisory authority"
+    },
+    {
+     "ref": "Art. 34",
+     "category": "Security of personal data",
+     "title": "Communication of a personal data breach to the data subject"
+    },
+    {
+     "ref": "Art. 35",
+     "category": "Controller and processor",
+     "title": "Data protection impact assessment"
+    },
+    {
+     "ref": "Art. 37",
+     "category": "Controller and processor",
+     "title": "Designation of the data protection officer"
+    },
+    {
+     "ref": "Art. 44",
+     "category": "International transfers",
+     "title": "General principle for transfers"
+    },
+    {
+     "ref": "Art. 46",
+     "category": "International transfers",
+     "title": "Transfers subject to appropriate safeguards"
+    }
+   ]
+  }
+ ]
+}
